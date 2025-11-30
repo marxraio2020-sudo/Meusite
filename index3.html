@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacto da Loucura</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            color: white;
+        }
+
+        /* TELA 1 - INICIAL */
+        #inicio {
+            height: 100vh; /* TELA CHEIA */
+            background: linear-gradient(135deg, #000, #1a0000, #330000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .botao {
+            margin-top: 25px;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 10px;
+            background: red;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            transform: scale(1.05);
+            background: #cc0000;
+        }
+
+        /* TELA 2 - TEXTO */
+        #pacto {
+            display: none;
+            height: 100vh; /* TELA CHEIA */
+            background: linear-gradient(135deg, #2b0000, #660000, #ff2e2e);
+            padding: 40px;
+            box-sizing: border-box;
+            overflow-y: auto; /* permite rolar caso o texto seja grande */
+        }
+
+        .texto {
+            max-width: 700px;
+            margin: auto;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 25px;
+            border-radius: 12px;
+            backdrop-filter: blur(3px);
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PRIMEIRA TELA -->
+    <section id="inicio">
+        <div class="container">
+            <h1>🔞 O Pacto da Loucura</h1>
+            <p class="sub">Clique aqui para fazer o pacto</p>
+            <button id="entrar" class="botao">Entrar</button>
+        </div>
+    </section>
+
+    <!-- SEGUNDA TELA (FULL SCREEN) -->
+    <section id="pacto">
+        <div class="texto">
+            <h2>Pacto Selado ❤️‍🔥</h2>
+
+            <p>
+                <!-- COLOQUE AQUI SUA POESIA -->
+Cansei de esperar. A sanidade já foi embora há muito tempo. 😈 Hoje eu só quero a tua boca na minha, sem pedir licença. Me joga na cama, me aperta, rasga essa roupa que me prende. Eu quero a prova do teu tesão na minha pele, agora.
+
+Esquece o romance, aqui a gente só faz loucura desenfreada. Me faz gemer tão alto que o vizinho vai escutar. Me vira de um jeito que eu não consiga nem respirar direito. Deixa a marca dos teus dentes onde tu sabe que eu gosto. 🥵
+
+Me domina, me mostra quem é que manda nessa cama. Eu quero ser tua, submissa ao que tu quiser inventar. E eu chupo cada milímetro do teu prazer. 👅 A gente só vai parar quando a gente não tiver mais força.
+
+Me usa até eu não conseguir mais andar. Me diz todas as sacanagens que tu sonha em fazer. Eu vou realizar cada uma, sem reclamar de nada. O chão, a parede, a mesa... Tu escolhe o lugar.
+
+O inferno de fogo é aqui, e tu é o meu pecado preferido. 🔥 Vem me foder... sem dó nem piedade. Vem logo. 😏
+            </p>
+ℳ𝒶𝓇𝓍💍
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("entrar").addEventListener("click", () => {
+            document.getElementById("inicio").style.display = "none";
+            document.getElementById("pacto").style.display = "flex";
+
+            document.getElementById("pacto").style.justifyContent = "center";
+            document.getElementById("pacto").style.alignItems = "center";
+
+            document.getElementById("pacto").scrollIntoView({
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+</html>
